@@ -234,6 +234,21 @@ nav a:hover {
     font-size: 0.9rem;
 }
 
+.project img {
+    border-radius: 6px;
+    border: 1px solid var(--border);
+    margin-top: 0.5rem;
+}
+
+.project-links a {
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.project-links a:hover {
+    text-decoration: underline;
+}
+
 
 /* ==========================================================================
    5. HERO
